@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BellaVita</title>
+  <link rel="icon" href="bellavita3.webp">
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+ 
+    .main-image {
+      width: 100%;
+      height: 450px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #ddd;
+      transition: 0.3s ease;
+    }
+
+   
+    .thumbnails {
+      margin-top: 20px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .thumbnails img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .thumbnails img:hover {
+      border-color: #000;
+      transform: scale(1.05);
+    }
+
+  
+    .product-title {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .product-description {
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 15px 0;
+      color: #444;
+    }
+
+    .price-box {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .price {
+      font-size: 30px;
+      font-weight: bold;
+      color: #000;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #888;
+    }
+
+    .discount {
+      background: #e60023;
+      color: #fff;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .btn-cart {
+      background: #000;
+      color: #fff;
+      padding: 14px 28px;
+      font-size: 17px;
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: 0.3s ease;
+      margin-top: 20px;
+    }
+
+    .btn-cart:hover {
+      background: #333;
+      transform: scale(1.05);
+    }
+
+  
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+    }
+
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    table th {
+      background: #000;
+      color: white;
+    }
+  </style>
+
+</head>
+<body>
+
+  <main>
+    <div class="container">
+
+      <section>
+        <img src="main.jpg" class="main-image" id="mainImage">
+
+        <div class="thumbnails">
+         <img src="bellavita2.webp">
+
+          <img src="bellavita2.webp" >
+
+          <img src="bellavita5.jpg" >
+
+          <img src="bellavita4.avif" >
+
+           <img src="bellavita4.avif" >
+        </div>
+      </section>
+
+    
+      <section>
+        <h1 class="product-title">Bella Vita Spray</h1>
+        <p class="product-subtitle">Eau de Parfum • 50ml</p>
+
+        <p class="product-description">
+          Bella Vita is a modern gourmand fragrance that blends juicy pear and sparkling bergamot with warm vanilla and creamy sandalwood.
+          Designed to last all day with a soft, elegant sillage — perfect for everyday wear and special evenings.
+        </p>
+
+ 
+        <div class="price-box">
+          <p class="price">$129.99</p>
+          <p class="old-price">$199.99</p>
+          <span class="discount">35% OFF</span>
+        </div>
+
+    
+        <button class="btn-cart">Add to Cart</button>
+
+      
+        <table>
+          <tr>
+            <th>Feature</th>
+            <th>Details</th>
+          </tr>
+          <tr>
+            <td>Fragrance Family</td>
+            <td>Gourmand • Floral • Woody</td>
+          </tr>
+          <tr>
+             <td>Top Notes</td>
+            <td>Pear, Bergamot</td>
+          </tr>
+          <tr>
+            <td>Heart Notes</td>
+            <td>Jasmine, Almond</td>
+          </tr>
+          <tr>
+             <td>Base Notes</td>
+            <td>Vanilla, Sandalwood, Musk</td>
+          </tr>
+        </table>
+
+      </section>
+
+    </div>
+  </main>
+
+</body>
+</html>
